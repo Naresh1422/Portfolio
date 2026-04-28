@@ -24,7 +24,6 @@ I enjoy solving real-world problems and continuously learning new technologies.
 -  Summarizes long podcast audio into short, meaningful text using NLP  
 -  Extracts key insights automatically  
 -  **Tech Stack:** Python, Transformers, NLP  
--  [View Project](#)
 
 ---
 
@@ -32,7 +31,6 @@ I enjoy solving real-world problems and continuously learning new technologies.
 -  Predicts healthcare costs based on patient data  
 -  Helps in cost estimation and analysis  
 -  **Tech Stack:** Python, Scikit-learn, Pandas  
--  [View Project](#)
 
 ---
 
@@ -40,7 +38,6 @@ I enjoy solving real-world problems and continuously learning new technologies.
 -  Detects food items from images  
 -  Estimates calorie intake using Deep Learning  
 -  **Tech Stack:** CNN, TensorFlow, OpenCV  
--  [View Project](#)
 
 ---
 
@@ -54,4 +51,4 @@ I enjoy solving real-world problems and continuously learning new technologies.
 ##  Contact Me
 -  Email: nareshmadival19@gmail.com  
 -  LinkedIn: https://linkedin.com/in/naresh-madival-087a0b2ab
--  GitHub: https://github.com/yourusername  
+-  GitHub: https://github.com/Naresh1422  
